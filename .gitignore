@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+
+# PyInstaller build artifacts (regenerate with the pyinstaller command in the README/workflow)
+build/
+dist/
+*.spec
+
+# Generated output / review state
+output/
+review_state.json
+*.review.json
